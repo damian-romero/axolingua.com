@@ -1,0 +1,111 @@
+# ─────────────────────────────────────────────────────────────
+# GLOBAL UI STRINGS — nav, footer, buttons, WhatsApp, form labels.
+# Everything the layouts/includes render comes from here.
+# Edit copy here, never in HTML files.
+# ─────────────────────────────────────────────────────────────
+
+es:
+  nav:
+    programs: "Programas"
+    about: "Nosotros"
+    contact: "Contacto"
+    cta: "Clase gratis"
+    # Reserved for the future student portal link (chat.axolingua.com).
+    # Rendered only when site config enables it — see _includes/nav.html.
+    portal: "Portal"
+    menu_label: "Menú"
+  cta:
+    primary: "Solicitar mi clase gratuita →"
+    free_badge: "Gratis"
+  banner:
+    title: "Prueba una clase antes de decidir."
+    text: "Tu primera sesión de 45 minutos incluye una evaluación de nivel y una clase muestra real. Sin compromiso y sin discurso de ventas. Solo una probada honesta de cómo trabajamos."
+  whatsapp:
+    prefill: "Hola, me interesa la clase gratuita de Axolingua."
+    label: "Escríbenos por WhatsApp"
+  form:
+    title: "Solicita tu clase gratuita"
+    name: "Nombre"
+    name_placeholder: "p. ej. Sofía Martínez"
+    email: "Correo electrónico"
+    email_placeholder: "sofia@correo.com"
+    whatsapp: "WhatsApp"
+    whatsapp_placeholder: "p. ej. 55 1234 5678"
+    program: "Programa que te interesa"
+    program_placeholder: "Elige un programa"
+    level: "Tu nivel actual (opcional)"
+    level_placeholder: "No estoy seguro/a"
+    level_options:
+      - "Empezando desde cero"
+      - "A1–A2 · Básico"
+      - "B1–B2 · Intermedio"
+      - "C1–C2 · Avanzado"
+      - "No estoy seguro/a"
+    message: "Cuéntanos de tus metas (opcional)"
+    message_hint: "¿Qué te trae por aquí? ¿Qué quieres poder hacer con el idioma?"
+    message_placeholder: "p. ej. Llegué a la CDMX hace tres meses y quiero sentirme en confianza en conversaciones cotidianas..."
+    submit: "Solicitar mi clase gratuita →"
+    note: "Tu primera consulta y clase muestra son gratis, sin ningún compromiso."
+  footer:
+    tagline: "Inglés para la vida que quieres vivir."
+    location: "Ciudad de México · axolingua.com"
+    email_label: "Correo"
+    whatsapp_label: "WhatsApp"
+  lang_toggle:
+    es: "ES"
+    en: "EN"
+  a11y:
+    skip: "Saltar al contenido"
+    whatsapp_aria: "Abrir chat de WhatsApp con Axolingua"
+
+en:
+  nav:
+    programs: "Programs"
+    about: "About"
+    contact: "Contact"
+    cta: "Free class"
+    portal: "Portal"
+    menu_label: "Menu"
+  cta:
+    primary: "Request my free class →"
+    free_badge: "Free"
+  banner:
+    title: "Try a class before you commit."
+    text: "Your first 45-minute session includes a level assessment and a real sample class. No obligation, no awkward sales pitch. Just an honest taste of how we work."
+  whatsapp:
+    prefill: "Hi, I'm interested in Axolingua's free class."
+    label: "Message us on WhatsApp"
+  form:
+    title: "Request your free class"
+    name: "Your name"
+    name_placeholder: "e.g. Sophie Martin"
+    email: "Email"
+    email_placeholder: "sophie@email.com"
+    whatsapp: "WhatsApp number"
+    whatsapp_placeholder: "e.g. +52 55 1234 5678"
+    program: "Program you're interested in"
+    program_placeholder: "Choose a program"
+    level: "Your current level (optional)"
+    level_placeholder: "Not sure yet"
+    level_options:
+      - "Starting from zero"
+      - "A1–A2 · Beginner"
+      - "B1–B2 · Intermediate"
+      - "C1–C2 · Advanced"
+      - "Not sure yet"
+    message: "Tell us a bit about your goals (optional)"
+    message_hint: "What brought you here? What do you want to be able to do with the language?"
+    message_placeholder: "e.g. I moved to Mexico City three months ago and I want to get comfortable in daily conversations..."
+    submit: "Request my free class →"
+    note: "Your first consultation and sample class are free, with no obligation."
+  footer:
+    tagline: "Language for the life you're living."
+    location: "Mexico City · axolingua.com"
+    email_label: "Email"
+    whatsapp_label: "WhatsApp"
+  lang_toggle:
+    es: "ES"
+    en: "EN"
+  a11y:
+    skip: "Skip to content"
+    whatsapp_aria: "Open a WhatsApp chat with Axolingua"

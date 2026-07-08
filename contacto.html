@@ -1,0 +1,35 @@
+---
+layout: default
+page_id: contact
+permalink: /contacto/
+hide_banner: true
+---
+{% comment %} CONTACT — the conversion page. Form + WhatsApp direct path. {% endcomment %}
+{% assign t = site.data.strings[site.active_lang] %}
+{% if site.active_lang == site.default_lang %}{% assign lang_prefix = '' %}{% else %}{% assign lang_prefix = '/' | append: site.active_lang %}{% endif %}
+{% assign pg = site.data.pages.contact[site.active_lang] %}
+
+<section class="page-header">
+  <div class="wrap">
+    <p class="section-label">{{ pg.header.label }}</p>
+    <h1 class="section-title">{{ pg.header.heading }}</h1>
+    <p class="lead">{{ pg.header.intro }}</p>
+  </div>
+</section>
+
+<section class="section--tight" style="padding-bottom: var(--s20);">
+  <div class="wrap">
+    <div class="contact-grid">
+      {% include contact-form.html %}
+
+      <aside class="direct-card">
+        <h2 class="direct-card__title">{{ pg.direct.heading }}</h2>
+        <p class="direct-card__text">{{ pg.direct.text }}</p>
+        <a class="btn btn-jade" href="https://wa.me/{{ site.whatsapp_number }}?text={{ t.whatsapp.prefill | url_encode }}" target="_blank" rel="noopener">{{ t.whatsapp.label }}</a>
+        <br>
+        <a class="btn btn-ghost" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+        <p class="direct-card__meta">{{ pg.timezone }}</p>
+      </aside>
+    </div>
+  </div>
+</section>

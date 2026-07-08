@@ -1,0 +1,71 @@
+---
+layout: default
+page_id: home
+permalink: /
+---
+{% comment %} HOME — all copy from _data/pages/home.yml + shared data files. {% endcomment %}
+{% assign t = site.data.strings[site.active_lang] %}
+{% if site.active_lang == site.default_lang %}{% assign lang_prefix = '' %}{% else %}{% assign lang_prefix = '/' | append: site.active_lang %}{% endif %}
+{% assign pg = site.data.pages.home[site.active_lang] %}
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <p class="hero__eyebrow">{{ pg.hero.eyebrow }}</p>
+    <h1 class="hero__headline">{{ pg.hero.headline }}</h1>
+    <p class="hero__sub">{{ pg.hero.sub }}</p>
+    <a class="btn btn-pink btn-lg" href="{{ lang_prefix }}/contacto/">{{ t.cta.primary }}</a>
+    <p class="hero__note">{{ pg.hero.note }}</p>
+  </div>
+</section>
+
+<!-- TWO-PATH AUDIENCE SPLIT -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="grid-2">
+      <div class="path-card path-card--pink">
+        <span class="tag tag--pink">{{ pg.paths.expat.tag }}</span>
+        <h2 class="path-card__title">{{ pg.paths.expat.title }}</h2>
+        <p class="path-card__text">{{ pg.paths.expat.text }}</p>
+        <a class="path-card__link" href="{{ lang_prefix }}/programas/">{{ pg.paths.expat.link }}</a>
+      </div>
+      <div class="path-card path-card--jade">
+        <span class="tag tag--jade">{{ pg.paths.mexican.tag }}</span>
+        <h2 class="path-card__title">{{ pg.paths.mexican.title }}</h2>
+        <p class="path-card__text">{{ pg.paths.mexican.text }}</p>
+        <a class="path-card__link" href="{{ lang_prefix }}/programas/">{{ pg.paths.mexican.link }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <div class="wrap">
+    <p class="section-label">{{ pg.how.label }}</p>
+    <h2 class="section-title">{{ pg.how.heading }}</h2>
+    <div class="steps">
+      {% for step in site.data.steps %}
+      <div class="step step--{{ step.accent }}" data-n="{{ forloop.index }}">
+        <h3 class="step__title">{{ step[site.active_lang].title }}</h3>
+        <p class="step__desc">{{ step[site.active_lang].description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTORS (brief) -->
+<section class="section--tight">
+  <div class="wrap">
+    <p class="section-label">{{ pg.instructors.label }}</p>
+    <h2 class="section-title">{{ pg.instructors.heading }}</h2>
+    <p class="lead" style="margin-bottom: var(--s8);">{{ pg.instructors.text }}</p>
+    <div class="grid-2">
+      {% for instructor in site.data.instructors %}
+        {% include instructor-card.html instructor=instructor %}
+      {% endfor %}
+    </div>
+    <p style="margin-top: var(--s6);"><a href="{{ lang_prefix }}/nosotros/">{{ pg.instructors.more }}</a></p>
+  </div>
+</section>

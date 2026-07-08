@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────────────────────
+# CONTACT PAGE + THANK-YOU PAGE COPY.
+# Form field labels live in _data/strings.yml (form:).
+# ─────────────────────────────────────────────────────────────
+
+es:
+  meta:
+    title: "Contacto — Axolingua | Solicita tu clase gratuita"
+    description: "Solicita tu primera sesión gratuita de 45 minutos: consulta + clase muestra, sin compromiso. Te respondemos en menos de 24 horas, normalmente por WhatsApp."
+  header:
+    label: "Contacto"
+    heading: "Empecemos."
+    intro: "Cuéntanos qué quieres lograr y te respondemos en menos de 24 horas — normalmente por WhatsApp. Tu primera sesión de 45 minutos es gratis: una consulta más una clase muestra, sin compromiso."
+  direct:
+    heading: "¿Prefieres escribirnos directo?"
+    text: "WhatsApp es nuestro canal más rápido. También puedes escribirnos por correo."
+  timezone: "Ciudad de México (GMT-6)"
+
+en:
+  meta:
+    title: "Contact — Axolingua | Request Your Free Class"
+    description: "Request your free 45-minute first session: consultation + sample class, no obligation. We reply within 24 hours, usually by WhatsApp."
+  header:
+    label: "Contact"
+    heading: "Let's get started."
+    intro: "Tell us what you want to achieve and we'll reply within 24 hours — usually by WhatsApp. Your first 45-minute session is free: a consultation plus a sample class, with no obligation."
+  direct:
+    heading: "Prefer to message us directly?"
+    text: "WhatsApp is our fastest channel. You can also reach us by email."
+  timezone: "Mexico City (GMT-6)"

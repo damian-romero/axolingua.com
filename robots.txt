@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /robots.txt
+sitemap: false
+---
+User-agent: *
+Allow: /
+Disallow: /gracias/
+Disallow: /en/gracias/
+
+Sitemap: {{ site.url }}/sitemap.xml

@@ -1,0 +1,68 @@
+# ─────────────────────────────────────────────────────────────
+# INSTRUCTORS — every credential here is verified against the
+# business plan instructor profiles. CONTENT INTEGRITY RULES:
+#   · Do NOT add "TESOL certified" for Laura (unconfirmed).
+#   · Damián is a native Spanish speaker with English C2 — do
+#     not present him as a native English speaker.
+#   · No invented years, students, or outcomes.
+# ─────────────────────────────────────────────────────────────
+
+- id: laura
+  avatar_initial: "L"
+  avatar_color: pink
+  es:
+    name: "Laura Viale"
+    role: "Instructora de español · Principal"
+    bio: "Lingüista académica con maestría en Lingüística Hispánica por la University of Arizona y licenciatura en Traducción e Interpretación español–inglés por la UMSA (Argentina). Más de 15 años enseñando español en todos los niveles, en universidades como Arizona, UNC Charlotte y Buenos Aires."
+    bio_short: "M.A. en Lingüística Hispánica (University of Arizona). Más de 15 años enseñando español en todos los niveles, de la universidad al uno a uno."
+    specialties: "Aprendizaje personalizado, inmersión cultural, redes sociales como material de clase, y la cultura del baile latino y la salsa."
+    languages:
+      - label: "Español nativo"
+        color: pink
+      - label: "Italiano C1"
+        color: neutral
+      - label: "Francés básico"
+        color: neutral
+  en:
+    name: "Laura Viale"
+    role: "Spanish Instructor · Primary"
+    bio: "An academic linguist with an M.A. in Hispanic Linguistics from the University of Arizona and a B.A. in Spanish–English Translation & Interpretation from UMSA (Argentina). Over 15 years teaching Spanish at every level, at universities including Arizona, UNC Charlotte, and Buenos Aires."
+    bio_short: "M.A. in Hispanic Linguistics (University of Arizona). 15+ years teaching Spanish at all levels, from university classrooms to one-on-one."
+    specialties: "Personalized learning, cultural immersion, social media as class material, and Latin dance & salsa culture."
+    languages:
+      - label: "Spanish native"
+        color: pink
+      - label: "Italian C1"
+        color: neutral
+      - label: "French basic"
+        color: neutral
+
+- id: damian
+  avatar_initial: "D"
+  avatar_color: jade
+  es:
+    name: "Damián Romero"
+    role: "Instructor de inglés y español · Secundario · Líder técnico"
+    bio: "Lingüista computacional con maestría en Tecnología del Lenguaje Humano y maestría en Lingüística Hispánica por la University of Arizona, y candidato a doctor en español (ABD). Casi una década de enseñanza universitaria de español (University of Arizona, Tec de Monterrey, UAQ)."
+    bio_short: "M.S. en Tecnología del Lenguaje Humano y M.A. en Lingüística Hispánica (University of Arizona). Casi una década de enseñanza universitaria."
+    specialties: "Integración de IA y tecnología como metodología, PLN, aprendizaje basado en proyectos, metodología SSP y clubes de conversación."
+    languages:
+      - label: "Español nativo (México)"
+        color: pink
+      - label: "Inglés C2"
+        color: jade
+      - label: "Portugués B1"
+        color: neutral
+  en:
+    name: "Damián Romero"
+    role: "English & Spanish Instructor · Secondary · Technical Lead"
+    bio: "A computational linguist with an M.S. in Human Language Technology and an M.A. in Hispanic Linguistics from the University of Arizona, and a PhD candidate in Spanish (ABD). Nearly a decade of university-level Spanish instruction (University of Arizona, Tec de Monterrey, UAQ)."
+    bio_short: "M.S. in Human Language Technology and M.A. in Hispanic Linguistics (University of Arizona). Nearly a decade of university teaching."
+    specialties: "AI & technology integration as methodology, NLP, project-based learning, SSP methodology, and conversation clubs."
+    languages:
+      - label: "Spanish native (Mexico)"
+        color: pink
+      - label: "English C2"
+        color: jade
+      - label: "Portuguese B1"
+        color: neutral

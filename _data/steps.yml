@@ -1,0 +1,36 @@
+# ─────────────────────────────────────────────────────────────
+# HOW IT WORKS — the 4 steps. Rendered on Home (and reusable
+# anywhere). `accent` drives the top-border color per brand.
+# ─────────────────────────────────────────────────────────────
+
+- accent: pink
+  es:
+    title: "Consulta gratuita + clase muestra"
+    description: "Nos conocemos, platicamos y te enseñamos algo. Sales con una idea clara de cómo sería trabajar juntos antes de comprometerte a nada."
+  en:
+    title: "Free consultation + sample class"
+    description: "We meet, we talk, we teach you something. You leave with a clear sense of what working together will look like before committing to anything."
+
+- accent: jade
+  es:
+    title: "Programa a tu medida"
+    description: "Con base en tus metas, tus intereses y tu horario, diseñamos una ruta de aprendizaje construida alrededor de ti, no un plan de estudios preempacado."
+  en:
+    title: "Custom syllabus"
+    description: "Based on your goals, your interests, and your schedule, we design a learning path that's built around you, not a pre-packaged curriculum."
+
+- accent: ochre
+  es:
+    title: "Sesiones que se adaptan"
+    description: "Cada sesión se ajusta a tu progreso. Si algo no funciona, lo cambiamos. Tu programa es un documento vivo, no un plan fijo."
+  en:
+    title: "Tailored sessions"
+    description: "Each session adapts to your progress. If something isn't working, we change it. The syllabus is a living document, not a fixed plan."
+
+- accent: neutral
+  es:
+    title: "Ajuste continuo"
+    description: "Conforme tu idioma crece, tus necesidades cambian. Seguimos revisando, ajustando el enfoque y construyendo juntos hacia el siguiente nivel."
+  en:
+    title: "Ongoing adjustment"
+    description: "As your language grows, your needs change. We keep checking in, adjusting focus, and building toward the next level together."

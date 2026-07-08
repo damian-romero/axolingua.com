@@ -1,0 +1,63 @@
+# ─────────────────────────────────────────────────────────────
+# ABOUT PAGE COPY — instructor credentials live in
+# _data/instructors.yml (verified facts only — see the integrity
+# note there). This file holds story + philosophy copy.
+# ─────────────────────────────────────────────────────────────
+
+es:
+  meta:
+    title: "Nosotros — Axolingua | Dos lingüistas académicos en la CDMX"
+    description: "Axolingua es un estudio boutique de tutoría bilingüe en la Ciudad de México, dirigido por Laura Viale y Damián Romero, dos lingüistas académicos. Conócenos."
+  header:
+    label: "Nosotros"
+    heading: "Dos lingüistas, un estudio"
+    intro: "Axolingua somos dos personas reales, no una escuela de idiomas. Enseñamos español e inglés a gente real: expatriados construyendo una vida en la CDMX, profesionales que necesitan rendir en otro idioma, y cualquiera que quiera ir más allá de lo que un salón de clases permite."
+  story:
+    label: "Nuestra historia"
+    heading: "Del aula universitaria a tu mesa"
+    paragraphs:
+      - "Los dos venimos de la lingüística académica: años de investigación y de enseñanza universitaria en Estados Unidos, México y Argentina. En ese camino aprendimos algo incómodo para la industria de los idiomas: el plan de estudios estándar no le queda bien a casi nadie."
+      - "Por eso en Axolingua no existe un currículo fijo. Cada programa se diseña alrededor de la persona: sus metas, su profesión, su vida diaria — y se ajusta sesión tras sesión. Tu programa es un documento vivo, no un plan que se archiva."
+      - "También usamos herramientas de inteligencia artificial de vanguardia como parte de nuestra metodología: no como sustituto de la enseñanza, sino como una forma de personalizar materiales y práctica a un nivel que antes no era posible."
+  philosophy:
+    label: "Nuestra filosofía"
+    heading: "El idioma es comunicación, no una materia escolar"
+    items:
+      - title: "Sin currículo fijo"
+        text: "Tu vida es el temario. Tu colonia, tu trabajo, tus conversaciones: de ahí sale el material de clase."
+      - title: "Metodología con respaldo"
+        text: "Décadas combinadas de formación en lingüística y enseñanza universitaria detrás de cada decisión pedagógica."
+      - title: "IA como herramienta seria"
+        text: "La formación de Damián en tecnología del lenguaje humano hace de la IA una metodología creíble, no una promesa de marketing."
+  team:
+    label: "El equipo"
+    heading: "Quiénes somos"
+
+en:
+  meta:
+    title: "About — Axolingua | Two Academic Linguists in Mexico City"
+    description: "Axolingua is a boutique bilingual tutoring studio in Mexico City, run by Laura Viale and Damián Romero, two academic linguists. Meet us."
+  header:
+    label: "About"
+    heading: "Two linguists, one studio"
+    intro: "Axolingua is two real people, not a language school. We teach Spanish and English to real people: expats building a life in CDMX, professionals who need to perform in another language, and anyone who wants to go deeper than a classroom ever allowed."
+  story:
+    label: "Our story"
+    heading: "From the university classroom to your table"
+    paragraphs:
+      - "We both come from academic linguistics: years of research and university teaching in the United States, Mexico, and Argentina. Along the way we learned something the language industry finds uncomfortable: the standard curriculum fits almost no one well."
+      - "That's why Axolingua has no fixed curriculum. Every program is designed around the person: their goals, their profession, their daily life — and adjusted session by session. Your syllabus is a living document, not a plan that gets filed away."
+      - "We also use state-of-the-art AI tools as part of our methodology, not as a substitute for teaching, but as a way to personalize materials and practice at a level that simply wasn't possible before."
+  philosophy:
+    label: "Our philosophy"
+    heading: "Language is communication, not a school subject"
+    items:
+      - title: "No fixed curriculum"
+        text: "Your life is the syllabus. Your neighborhood, your job, your conversations. That's where class material comes from."
+      - title: "Research-backed methodology"
+        text: "Combined decades of training in linguistics and university teaching behind every pedagogical decision."
+      - title: "AI as serious methodology"
+        text: "Damián's training in human language technology makes AI use credible methodology, not a marketing claim."
+  team:
+    label: "The team"
+    heading: "Who we are"

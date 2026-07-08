@@ -1,0 +1,27 @@
+{% comment %}
+  Reusable program card. Usage:
+    {% include program-card.html program=p %}
+  where p is an entry from _data/programs.yml. Copy comes from the
+  active language block; color drives stripe/tag/button classes.
+{% endcomment %}
+{% assign pc = include.program[site.active_lang] %}
+{% assign color = include.program.color %}
+<article class="program-card">
+  <div class="program-card__stripe stripe--{{ color }}"></div>
+  <div class="program-card__body">
+    <div class="program-card__tag"><span class="tag tag--{{ color }}">{{ pc.tag }}</span></div>
+    <h3 class="program-card__title">{{ pc.title }}</h3>
+    <p class="program-card__desc">{{ pc.description }}</p>
+    <div class="program-card__subjects">
+      {% for subject in pc.subjects %}<span class="tag tag--subject">{{ subject }}</span>{% endfor %}
+    </div>
+    <div class="program-card__footer">
+      <span class="program-card__meta">{{ pc.meta }}</span>
+      {% case color %}
+        {% when 'pink' %}<a class="btn btn-outline-pink btn-sm" href="{{ lang_prefix }}/contacto/">{{ t.nav.cta }}</a>
+        {% when 'jade' %}<a class="btn btn-outline-jade btn-sm" href="{{ lang_prefix }}/contacto/">{{ t.nav.cta }}</a>
+        {% else %}<a class="btn btn-ghost btn-sm" href="{{ lang_prefix }}/contacto/">{{ t.nav.cta }}</a>
+      {% endcase %}
+    </div>
+  </div>
+</article>

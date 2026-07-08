@@ -1,0 +1,62 @@
+# ─────────────────────────────────────────────────────────────
+# PROGRAMS PAGE COPY — the four program cards themselves live in
+# _data/programs.yml; this file holds the page framing copy.
+# ─────────────────────────────────────────────────────────────
+
+es:
+  meta:
+    title: "Programas — Axolingua | Español, inglés, SSP y grupos de conversación"
+    description: "Cuatro programas a tu medida en la CDMX: español para expatriados, inglés para mexicanos, español para fines específicos (SSP) y grupos de conversación. Primera clase gratis."
+  header:
+    label: "Programas"
+    heading: "Un programa construido contigo, no un curso de estante"
+    intro: "Ningún programa de Axolingua es fijo. Estos cuatro son puntos de partida: en tu consulta gratuita definimos juntos el contenido, el ritmo y las metas."
+  formats:
+    label: "Formatos"
+    heading: "Cómo puedes tomar clase"
+    cards:
+      - icon: "◎"
+        title: "Sesiones 1 a 1"
+        text: "Completamente privadas y a tu medida. Nos enfocamos exactamente en lo que necesitas, a tu ritmo. El camino más rápido hacia un uso seguro del idioma."
+        pill: "Español · Inglés"
+      - icon: "◎ ◎"
+        title: "Parejas y grupos pequeños"
+        text: "Parejas, colegas o amigos aprendiendo juntos. Sesiones compartidas con un programa diseñado alrededor de todos — no un punto medio a regañadientes."
+        pill: "2–3 personas"
+      - icon: "◎ ◎ ◎"
+        title: "Grupos de conversación"
+        text: "Sesiones grupales guiadas alrededor de un tema. Perfectas para practicar la conversación en tiempo real en un ambiente relajado y sin presión."
+        pill: "3–5 personas"
+  levels:
+    label: "Niveles"
+    heading: "Trabajamos con todos los niveles del MCER"
+    text: "Del A1 al C2. En tu primera sesión hacemos una evaluación breve de nivel — sin examen formal, sin estrés — para saber exactamente de dónde partimos."
+
+en:
+  meta:
+    title: "Programs — Axolingua | Spanish, English, SSP & Conversation Groups"
+    description: "Four tailored programs in Mexico City: Spanish for expats, English for Mexicans, Spanish for Specific Purposes (SSP), and conversation groups. Your first class is free."
+  header:
+    label: "Programs"
+    heading: "A program built with you, not off a shelf"
+    intro: "No Axolingua program is fixed. These four are starting points: in your free consultation we define the content, the pace, and the goals together."
+  formats:
+    label: "Formats"
+    heading: "How you can take classes"
+    cards:
+      - icon: "◎"
+        title: "1-on-1 sessions"
+        text: "Fully private, fully tailored. We focus on exactly what you need, at your pace. The fastest path to confident use of the language."
+        pill: "Spanish · English"
+      - icon: "◎ ◎"
+        title: "Couples & small groups"
+        text: "Partners, colleagues, or friends learning together. Shared sessions with a syllabus designed around everyone in the group — not a compromise."
+        pill: "2–3 people"
+      - icon: "◎ ◎ ◎"
+        title: "Conversation groups"
+        text: "Guided group sessions around a theme or topic. Perfect for practicing real-time speaking in a low-stakes, supportive environment."
+        pill: "3–5 people"
+  levels:
+    label: "Levels"
+    heading: "We work with every CEFR level"
+    text: "From A1 to C2. Your first session includes a brief level assessment — no formal exam, no stress — so we know exactly where to start."

@@ -1,0 +1,63 @@
+---
+layout: default
+page_id: programs
+permalink: /programas/
+---
+{% comment %} PROGRAMS — four cards from _data/programs.yml, formats, CEFR guide. {% endcomment %}
+{% assign t = site.data.strings[site.active_lang] %}
+{% if site.active_lang == site.default_lang %}{% assign lang_prefix = '' %}{% else %}{% assign lang_prefix = '/' | append: site.active_lang %}{% endif %}
+{% assign pg = site.data.pages.programs[site.active_lang] %}
+
+<section class="page-header">
+  <div class="wrap">
+    <p class="section-label">{{ pg.header.label }}</p>
+    <h1 class="section-title">{{ pg.header.heading }}</h1>
+    <p class="lead">{{ pg.header.intro }}</p>
+  </div>
+</section>
+
+<!-- FOUR PROGRAM CARDS -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="program-cards">
+      {% for program in site.data.programs %}
+        {% include program-card.html program=program %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- FORMATS -->
+<section class="section--tight">
+  <div class="wrap">
+    <p class="section-label">{{ pg.formats.label }}</p>
+    <h2 class="section-title">{{ pg.formats.heading }}</h2>
+    <div class="grid-3">
+      {% for card in pg.formats.cards %}
+      <div class="format-card">
+        <span class="format-card__icon" aria-hidden="true">{{ card.icon }}</span>
+        <h3 class="format-card__title">{{ card.title }}</h3>
+        <p class="format-card__desc">{{ card.text }}</p>
+        <span class="format-card__pill">{{ card.pill }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CEFR LEVELS -->
+<section class="section--tight">
+  <div class="wrap">
+    <p class="section-label">{{ pg.levels.label }}</p>
+    <h2 class="section-title">{{ pg.levels.heading }}</h2>
+    <p class="lead" style="margin-bottom: var(--s6);">{{ pg.levels.text }}</p>
+    <div style="display:flex; gap: var(--s2); flex-wrap: wrap;">
+      <span class="level level--a">A1</span>
+      <span class="level level--a">A2</span>
+      <span class="level level--b">B1</span>
+      <span class="level level--b">B2</span>
+      <span class="level level--c">C1</span>
+      <span class="level level--c">C2</span>
+    </div>
+  </div>
+</section>

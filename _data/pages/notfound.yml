@@ -1,0 +1,14 @@
+# 404 page copy — single page serves both languages (Netlify
+# serves one /404.html), so both blocks render on it.
+
+es:
+  meta:
+    title: "Página no encontrada · Page not found — Axolingua"
+    description: "La página que buscas no existe. The page you're looking for doesn't exist."
+  heading: "Esta página no existe."
+  text: "Puede que el enlace esté roto o que la página se haya movido. Lo que sí existe: tu primera clase gratis."
+  home: "← Volver al inicio"
+en:
+  heading: "This page doesn't exist."
+  text: "The link may be broken or the page may have moved. What does exist: your free first class."
+  home: "← Back to home"

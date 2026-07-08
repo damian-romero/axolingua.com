@@ -1,0 +1,23 @@
+{% comment %}
+  Reusable instructor card. Usage:
+    {% include instructor-card.html instructor=i full=true %}
+  full=true renders the long bio + specialties (About page);
+  otherwise the short bio (Home).
+{% endcomment %}
+{% assign ic = include.instructor[site.active_lang] %}
+<article class="teacher-card">
+  <div class="teacher-card__avatar avatar--{{ include.instructor.avatar_color }}" aria-hidden="true">{{ include.instructor.avatar_initial }}</div>
+  <div>
+    <h3 class="teacher-card__name">{{ ic.name }}</h3>
+    <span class="teacher-card__role">{{ ic.role }}</span>
+    {% if include.full %}
+      <p class="teacher-card__bio">{{ ic.bio }}</p>
+      <p class="teacher-card__bio">{{ ic.specialties }}</p>
+    {% else %}
+      <p class="teacher-card__bio">{{ ic.bio_short }}</p>
+    {% endif %}
+    <div class="teacher-card__langs">
+      {% for l in ic.languages %}<span class="tag tag--{{ l.color }}">{{ l.label }}</span>{% endfor %}
+    </div>
+  </div>
+</article>

@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────────────────────────
+# PROGRAMS — content as data. Cards on Home and Programs are
+# generated from this file, per language. `color` drives the
+# stripe/tag/button styling (pink | jade | ochre | neutral) and
+# never changes per program (brand rule).
+# ─────────────────────────────────────────────────────────────
+
+- id: spanish-expats
+  color: pink
+  es:
+    tag: "Español para Expatriados"
+    title: "Español hecho para tu vida en la CDMX"
+    description: "No es el español del libro de texto: es el idioma real de tu colonia, tu mercado y tus colegas. Construimos tu programa alrededor de tu vida diaria y tus metas."
+    subjects: ["Vida diaria", "Comida y cultura", "Trabajo"]
+    meta: "1 a 1 · A tu medida"
+  en:
+    tag: "Spanish for Expats"
+    title: "Spanish built for life in Mexico City"
+    description: "Not textbook Spanish — the real language of your neighborhood, your market, your colleagues. We build your syllabus around your actual daily life and goals."
+    subjects: ["Daily Life", "Food & Culture", "Business"]
+    meta: "1-on-1 · Tailored"
+
+- id: english-mexicans
+  color: jade
+  es:
+    tag: "Inglés para Mexicanos"
+    title: "Inglés para cómo lo usas en realidad"
+    description: "Metas profesionales o personales: diseñamos tu programa alrededor de tus contextos reales: juntas, viajes, escritura, conversaciones y no de ejercicios de gramática."
+    subjects: ["Negocios", "Académico", "Viajes"]
+    meta: "1 a 1 · A tu medida"
+  en:
+    tag: "English for Mexicans"
+    title: "English for how you actually use it"
+    description: "Whether your goals are professional or personal, we build a program around your real contexts: meetings, travel, writing, conversations instead of grammar drills."
+    subjects: ["Business", "Academic", "Travel"]
+    meta: "1-on-1 · Tailored"
+
+- id: ssp
+  color: ochre
+  es:
+    tag: "Español para Fines Específicos (SSP)"
+    title: "Lenguaje especializado para trabajo especializado"
+    description: "Derecho, medicina, arquitectura, academia: hay campos que exigen un lenguaje que va más allá de la fluidez. Diseñamos programas de español para fines específicos con el vocabulario y el registro que tu profesión requiere."
+    subjects: ["Legal", "Médico", "Arquitectura", "Académico"]
+    meta: "1 a 1 · Por campo"
+  en:
+    tag: "Spanish for Specific Purposes (SSP)"
+    title: "Specialist language for specialist work"
+    description: "Legal, medical, architectural, academic: some fields demand language that goes beyond fluency. We design SSP programs with the vocabulary and register your profession requires."
+    subjects: ["Legal", "Medical", "Architecture", "Academic"]
+    meta: "1-on-1 · Field-specific"
+
+- id: conversation-groups
+  color: neutral
+  es:
+    tag: "Grupos de Conversación"
+    title: "Practica con otros. Habla más. Teme menos."
+    description: "Grupos pequeños y guiados de 3 a 5 personas alrededor de un tema o un interés compartido. La forma más rápida de romper el hielo y construir fluidez hablada real."
+    subjects: ["Español", "Inglés", "Niveles mixtos"]
+    meta: "Grupo pequeño · 3–5 personas"
+  en:
+    tag: "Conversation Groups"
+    title: "Practice with others. Speak more. Fear less."
+    description: "Small guided groups 3 to 5 people around a theme, a topic, a shared interest. The fastest way to break the freeze and build real spoken fluency."
+    subjects: ["Spanish", "English", "Mixed levels"]
+    meta: "Small group · 3–5 people"

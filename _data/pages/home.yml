@@ -1,0 +1,63 @@
+# ─────────────────────────────────────────────────────────────
+# HOME PAGE COPY — Laura: edita el texto aquí, no en el HTML.
+# ─────────────────────────────────────────────────────────────
+
+es:
+  meta:
+    title: "Axolingua — Clases de español e inglés en la Ciudad de México"
+    description: "Estudio boutique de tutoría bilingüe en la CDMX, dirigido por dos lingüistas académicos. Español para expatriados e inglés para mexicanos, a tu medida. Primera clase gratis."
+  hero:
+    eyebrow: "Estudio de tutoría bilingüe · Ciudad de México"
+    headline: "Inglés para la vida que quieres vivir."
+    sub: "Clases de inglés y español diseñadas alrededor de tu vida: tu trabajo, tu colonia, tus conversaciones. Sin plan de estudios genérico: cada programa se construye contigo."
+    note: "Primera sesión de 45 minutos gratis · consulta + clase muestra"
+  paths:
+    heading: "Dos caminos, un estudio"
+    expat:
+      tag: "Español para Inmigrantes"
+      title: "¿Llegaste a la CDMX y quieres hablar de verdad?"
+      text: "No es el español del libro de texto: es el de tu colonia, tu mercado y tus colegas. Construimos tu programa alrededor de tu vida diaria."
+      link: "Conoce el programa →"
+    mexican:
+      tag: "Inglés para Mexicanos"
+      title: "Inglés para tu trabajo y tu vida"
+      text: "Juntas, presentaciones, viajes, entrevistas, escuelas: diseñamos tu programa alrededor de tus contextos reales, no de ejercicios de gramática."
+      link: "Conoce el programa →"
+  how:
+    label: "Cómo funciona"
+    heading: "De la primera plática a un programa hecho para ti"
+  instructors:
+    label: "Quiénes enseñan"
+    heading: "Dos lingüistas académicos, un estudio"
+    text: "Axolingua es el único estudio de tutoría bilingüe en la Ciudad de México dirigido por dos lingüistas académicos, con metodología individualizada respaldada por investigación y herramientas de IA de vanguardia."
+    more: "Conócenos →"
+
+en:
+  meta:
+    title: "Axolingua — Spanish & English Tutoring in Mexico City"
+    description: "Boutique bilingual tutoring studio in Mexico City, run by two academic linguists. Personalized Spanish for expats and English for professionals. Your first class is free."
+  hero:
+    eyebrow: "Bilingual tutoring studio · Mexico City"
+    headline: "Language for the life you're living."
+    sub: "Spanish and English lessons designed around your life: your work, your neighborhood, your conversations. No pre-packaged curriculum: every program is built with you."
+    note: "First 45-minute session free · consultation + sample class"
+  paths:
+    heading: "Two paths, one studio"
+    expat:
+      tag: "Spanish for Expats"
+      title: "New to CDMX and want to actually speak?"
+      text: "Not textbook Spanish: the real language of your neighborhood, your market, your colleagues. We build your syllabus around your actual daily life."
+      link: "See the program →"
+    mexican:
+      tag: "English for Mexicans"
+      title: "English for your work and your life"
+      text: "Meetings, presentations, travel, interviews:  we design your program around your real contexts, not grammar drills."
+      link: "See the program →"
+  how:
+    label: "How it works"
+    heading: "From the first conversation to a program built for you"
+  instructors:
+    label: "Who teaches"
+    heading: "Two academic linguists, one studio"
+    text: "Axolingua is the only bilingual tutoring studio in Mexico City run by two academic linguists, using individualized, research-backed methodology and state-of-the-art AI tools."
+    more: "Meet us →"

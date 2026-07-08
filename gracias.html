@@ -1,0 +1,24 @@
+---
+layout: default
+page_id: thanks
+permalink: /gracias/
+hide_banner: true
+sitemap: false
+noindex: true
+---
+{% comment %} THANK-YOU — post-submit expectations + faster WhatsApp path. {% endcomment %}
+{% assign t = site.data.strings[site.active_lang] %}
+{% if site.active_lang == site.default_lang %}{% assign lang_prefix = '' %}{% else %}{% assign lang_prefix = '/' | append: site.active_lang %}{% endif %}
+{% assign pg = site.data.pages.thanks[site.active_lang] %}
+
+<section class="simple-page">
+  <div class="wrap">
+    <span class="free-badge">{{ t.cta.free_badge }}</span>
+    <h1 class="simple-page__heading">{{ pg.heading }}</h1>
+    <p class="simple-page__text">{{ pg.text }}</p>
+    <div class="simple-page__actions">
+      <a class="btn btn-jade btn-lg" href="https://wa.me/{{ site.whatsapp_number }}?text={{ t.whatsapp.prefill | url_encode }}" target="_blank" rel="noopener">{{ t.whatsapp.label }}</a>
+    </div>
+    <a class="simple-page__back" href="{{ lang_prefix }}/">{{ pg.back }}</a>
+  </div>
+</section>

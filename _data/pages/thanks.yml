@@ -1,0 +1,19 @@
+# ─────────────────────────────────────────────────────────────
+# THANK-YOU PAGE COPY (post form submit).
+# ─────────────────────────────────────────────────────────────
+
+es:
+  meta:
+    title: "¡Gracias! — Axolingua"
+    description: "Recibimos tu solicitud de clase gratuita. Te respondemos en menos de 24 horas, normalmente por WhatsApp."
+  heading: "¡Listo! Recibimos tu solicitud."
+  text: "Te vamos a responder en menos de 24 horas, normalmente por WhatsApp. Mientras tanto, si prefieres no esperar, escríbenos directo:"
+  back: "← Volver al inicio"
+
+en:
+  meta:
+    title: "Thank You! — Axolingua"
+    description: "We received your free class request. We'll reply within 24 hours, usually by WhatsApp."
+  heading: "Done! We received your request."
+  text: "We'll get back to you within 24 hours, usually by WhatsApp. In the meantime, if you'd rather not wait, message us directly:"
+  back: "← Back to home"

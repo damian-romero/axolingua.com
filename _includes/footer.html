@@ -1,0 +1,26 @@
+{% comment %} Footer: wordmark, nav links, WhatsApp, email, location. {% endcomment %}
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="wordmark"><em>axo</em>lingua</span>
+        <div class="footer__tagline">{{ t.footer.tagline }}</div>
+      </div>
+
+      <div class="footer__col">
+        <h4>{{ t.nav.menu_label }}</h4>
+        <a href="{{ lang_prefix }}/programas/">{{ t.nav.programs }}</a>
+        <a href="{{ lang_prefix }}/nosotros/">{{ t.nav.about }}</a>
+        <a href="{{ lang_prefix }}/contacto/">{{ t.nav.contact }}</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>{{ t.nav.contact }}</h4>
+        <a href="https://wa.me/{{ site.whatsapp_number }}?text={{ t.whatsapp.prefill | url_encode }}" rel="noopener">{{ t.footer.whatsapp_label }}</a>
+        <a href="mailto:{{ site.contact_email }}">{{ t.footer.email_label }}</a>
+      </div>
+    </div>
+
+    <div class="footer__meta">{{ t.footer.location }}</div>
+  </div>
+</footer>

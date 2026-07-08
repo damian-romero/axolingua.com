@@ -1,0 +1,66 @@
+{% comment %}
+  Netlify Form — the site's single conversion event.
+  · name="free-class" is language-neutral so both language versions
+    land in ONE Netlify form inbox.
+  · Honeypot: netlify-honeypot="bot-field".
+  · Hidden "idioma" field captures the active language.
+  · Redirects to the language-appropriate thank-you page.
+  Labels/placeholders come from _data/strings.yml (form:).
+{% endcomment %}
+<div class="form-card">
+  <h2 class="form-card__title">{{ t.form.title }}</h2>
+  <form name="free-class" method="POST" action="{{ lang_prefix }}/gracias/"
+        data-netlify="true" netlify-honeypot="bot-field" accept-charset="UTF-8">
+    <input type="hidden" name="form-name" value="free-class">
+    <input type="hidden" name="idioma" value="{{ site.active_lang }}">
+    <p hidden aria-hidden="true"><label>Don't fill this out: <input name="bot-field"></label></p>
+
+    <div class="form-group">
+      <label class="form-label" for="ff-name">{{ t.form.name }}</label>
+      <input class="form-input" type="text" id="ff-name" name="nombre" required
+             autocomplete="name" placeholder="{{ t.form.name_placeholder }}">
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="ff-email">{{ t.form.email }}</label>
+      <input class="form-input" type="email" id="ff-email" name="email" required
+             autocomplete="email" placeholder="{{ t.form.email_placeholder }}">
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="ff-whatsapp">{{ t.form.whatsapp }}</label>
+      <input class="form-input" type="tel" id="ff-whatsapp" name="whatsapp" required
+             autocomplete="tel" placeholder="{{ t.form.whatsapp_placeholder }}">
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="ff-program">{{ t.form.program }}</label>
+      <select class="form-input" id="ff-program" name="programa" required>
+        <option value="" disabled selected>{{ t.form.program_placeholder }}</option>
+        {% for program in site.data.programs %}
+        <option value="{{ program[site.active_lang].tag }}">{{ program[site.active_lang].tag }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="ff-level">{{ t.form.level }}</label>
+      <select class="form-input" id="ff-level" name="nivel">
+        <option value="" selected>{{ t.form.level_placeholder }}</option>
+        {% for level in t.form.level_options %}
+        <option value="{{ level }}">{{ level }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="ff-message">{{ t.form.message }}</label>
+      <span class="form-hint">{{ t.form.message_hint }}</span>
+      <textarea class="form-input" id="ff-message" name="mensaje"
+                placeholder="{{ t.form.message_placeholder }}"></textarea>
+    </div>
+
+    <button class="btn btn-pink btn-lg" type="submit" style="width:100%;justify-content:center;">{{ t.form.submit }}</button>
+    <p class="form-note">{{ t.form.note }}</p>
+  </form>
+</div>

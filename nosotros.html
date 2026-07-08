@@ -1,0 +1,63 @@
+---
+layout: default
+page_id: about
+permalink: /nosotros/
+---
+{% comment %}
+  ABOUT — story, philosophy, full instructor profiles.
+  CONTENT INTEGRITY: credentials render from _data/instructors.yml,
+  which contains only facts verified against the business plan.
+{% endcomment %}
+{% assign t = site.data.strings[site.active_lang] %}
+{% if site.active_lang == site.default_lang %}{% assign lang_prefix = '' %}{% else %}{% assign lang_prefix = '/' | append: site.active_lang %}{% endif %}
+{% assign pg = site.data.pages.about[site.active_lang] %}
+
+<section class="page-header">
+  <div class="wrap">
+    <p class="section-label">{{ pg.header.label }}</p>
+    <h1 class="section-title">{{ pg.header.heading }}</h1>
+    <p class="lead">{{ pg.header.intro }}</p>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="section--tight">
+  <div class="wrap">
+    <p class="section-label">{{ pg.story.label }}</p>
+    <h2 class="section-title">{{ pg.story.heading }}</h2>
+    <div class="prose">
+      {% for paragraph in pg.story.paragraphs %}
+      <p>{{ paragraph }}</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="section--tight">
+  <div class="wrap">
+    <p class="section-label">{{ pg.philosophy.label }}</p>
+    <h2 class="section-title">{{ pg.philosophy.heading }}</h2>
+    <div class="grid-3">
+      {% for item in pg.philosophy.items %}
+      <div class="info-card">
+        <h3 class="info-card__title">{{ item.title }}</h3>
+        <p class="info-card__text">{{ item.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- FULL INSTRUCTOR PROFILES -->
+<section class="section--tight">
+  <div class="wrap">
+    <p class="section-label">{{ pg.team.label }}</p>
+    <h2 class="section-title">{{ pg.team.heading }}</h2>
+    <div class="grid-2">
+      {% for instructor in site.data.instructors %}
+        {% include instructor-card.html instructor=instructor full=true %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
