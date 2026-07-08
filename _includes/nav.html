@@ -16,6 +16,8 @@
       <span class="wordmark"><em>axo</em>lingua</span>
     </a>
 
+    {% assign base_slug = page.url | remove_first: '/en' %}
+
     <nav class="nav__links" id="nav-links">
       <a class="nav__link {% if page.url == '/programas/' %}is-active{% endif %}" href="{{ lang_prefix }}/programas/">{{ t.nav.programs }}</a>
       <a class="nav__link {% if page.url == '/nosotros/' %}is-active{% endif %}" href="{{ lang_prefix }}/nosotros/">{{ t.nav.about }}</a>
@@ -23,11 +25,14 @@
       {% if site.portal_url %}
       <a class="nav__link" href="{{ site.portal_url }}">{{ t.nav.portal }}</a>
       {% endif %}
+      <div class="lang-toggle lang-toggle--mobile">
+        <a {% static_href %}href="{{ base_slug }}"{% endstatic_href %} {% if site.active_lang == 'es' %}class="is-active" aria-current="true"{% endif %} lang="es" hreflang="es">{{ t.lang_toggle.es }}</a>
+        <a {% static_href %}href="/en{{ base_slug }}"{% endstatic_href %} {% if site.active_lang == 'en' %}class="is-active" aria-current="true"{% endif %} lang="en" hreflang="en">{{ t.lang_toggle.en }}</a>
+      </div>
     </nav>
 
     <div class="nav__right">
-      {% assign base_slug = page.url | remove_first: '/en' %}
-      <div class="lang-toggle">
+      <div class="lang-toggle lang-toggle--desktop">
         <a {% static_href %}href="{{ base_slug }}"{% endstatic_href %} {% if site.active_lang == 'es' %}class="is-active" aria-current="true"{% endif %} lang="es" hreflang="es">{{ t.lang_toggle.es }}</a>
         <a {% static_href %}href="/en{{ base_slug }}"{% endstatic_href %} {% if site.active_lang == 'en' %}class="is-active" aria-current="true"{% endif %} lang="en" hreflang="en">{{ t.lang_toggle.en }}</a>
       </div>

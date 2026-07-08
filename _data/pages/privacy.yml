@@ -1,0 +1,338 @@
+# ─────────────────────────────────────────────────────────────
+# AVISO DE PRIVACIDAD (LFPDPPP).
+# The Spanish version is the legally authoritative text —
+# the English version is a courtesy translation for reference.
+# Content is markdown so it can be edited without touching HTML;
+# it renders via {{ pg.content | markdownify }} in aviso-de-privacidad.html.
+# When updating, also bump `updated:` in both languages.
+# ─────────────────────────────────────────────────────────────
+
+es:
+  meta:
+    title: "Aviso de Privacidad — Axolingua"
+    description: "Aviso de Privacidad Integral de Axolingua conforme a la LFPDPPP: qué datos recabamos, para qué los usamos y cómo ejercer tus derechos ARCO."
+  header:
+    label: "Legal"
+    heading: "Aviso de Privacidad Integral"
+    subheading: "Cómo tratamos tus datos personales en Axolingua, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)."
+    updated_label: "Última actualización"
+    updated: "08 de julio de 2026"
+  content: |
+    ## 1. Identidad y domicilio del responsable
+
+    En cumplimiento de los artículos 15 y 16 de la *Ley Federal de Protección de Datos Personales en Posesión de los Particulares* ("LFPDPPP"), **Axolingua** (en adelante, "el Responsable"), con domicilio en Ciudad de México, México, y correo electrónico de contacto **info@axolingua.com**, es responsable del tratamiento y protección de sus datos personales.
+
+    ## 2. Alcance del presente Aviso
+
+    El presente Aviso de Privacidad aplica al tratamiento de datos personales recabados a través de:
+
+    - El sitio web www.axolingua.com, sus sub-dominios y sus formularios de contacto.
+    - Comunicaciones directas por correo electrónico, teléfono o mensajería con el Responsable.
+    - La prestación de los servicios de tutoría de idiomas contratados por el Titular.
+
+    ## 3. Datos personales que se recaban
+
+    Para las finalidades descritas en este Aviso, el Responsable recaba los siguientes datos personales:
+
+    ### 3.1 Datos de identificación y contacto
+
+    - Nombre completo.
+    - Correo electrónico.
+    - Número telefónico (opcional).
+    - País y ciudad de residencia (para agendar sesiones considerando husos horarios).
+
+    ### 3.2 Datos fiscales (únicamente si el Titular solicita factura CFDI)
+
+    - Nombre o razón social conforme a constancia de situación fiscal.
+    - Registro Federal de Contribuyentes (RFC).
+    - Domicilio fiscal.
+    - Régimen fiscal y uso de CFDI.
+    - Correo electrónico para envío de comprobantes fiscales.
+
+    ### 3.3 Datos pedagógicos derivados de la prestación del servicio
+
+    - Nivel de dominio del idioma objetivo y evaluación diagnóstica inicial.
+    - Objetivos de aprendizaje, profesión, intereses y contexto declarados por el Titular.
+    - Registro de sesiones (fechas, duración, temas, tareas asignadas y observaciones del instructor).
+    - Materiales producidos por el Titular en el marco de las sesiones (ejercicios, textos, grabaciones cuando el Titular las autorice expresamente).
+
+    ### 3.4 Datos de navegación (véase Sección 8)
+
+    - Dirección IP, tipo de navegador y dispositivo, páginas visitadas y tiempo de navegación.
+
+    ## 4. Finalidades del tratamiento
+
+    ### 4.1 Finalidades primarias (necesarias para la relación jurídica)
+
+    - Atender solicitudes de información y consultas iniciales a través del formulario de contacto.
+    - Agendar y realizar la consulta y clase muestra gratuita de 45 minutos.
+    - Diseñar un plan de estudios personalizado con base en el nivel, objetivos y contexto del Titular.
+    - Impartir las sesiones de tutoría contratadas, dar seguimiento al progreso y adaptar el syllabus.
+    - Enviar comunicaciones operativas relacionadas con el servicio (agenda, recordatorios, cambios de sesión, materiales de apoyo).
+    - Procesar cobros por SPEI o PayPal y, en su caso, emitir facturas CFDI conforme a la normativa fiscal aplicable.
+    - Dar cumplimiento a obligaciones legales, fiscales y contractuales del Responsable.
+
+    ### 4.2 Finalidades secundarias (no necesarias para el servicio)
+
+    De manera adicional, el Responsable podrá utilizar sus datos para las siguientes finalidades:
+
+    - Solicitar retroalimentación sobre la calidad del servicio.
+    - Enviar información sobre nuevos programas, talleres, grupos de conversación u otros servicios de Axolingua.
+    - Enviar contenidos educativos, recursos gratuitos o boletines informativos.
+
+    **Consentimiento para finalidades secundarias:** En caso de que el Titular no desee que sus datos sean tratados para las finalidades secundarias, podrá manifestarlo:
+
+    - Marcando la casilla correspondiente en el formulario de contacto al momento de la recolección; o
+    - Enviando un correo electrónico a info@axolingua.com solicitando la exclusión.
+
+    La negativa al tratamiento para finalidades secundarias no será motivo para negar los servicios contratados.
+
+    ## 5. Transferencias de datos personales
+
+    El Responsable no vende, alquila ni comercializa datos personales del Titular. No obstante, para poder prestar los servicios y cumplir con obligaciones legales, el Responsable transfiere ciertos datos a los siguientes terceros:
+
+    - **Servicio de Administración Tributaria (SAT):** para el cumplimiento de obligaciones fiscales, cuando el Titular solicite factura CFDI.
+    - **PayPal (PayPal Holdings, Inc.):** cuando el Titular elija esta modalidad de pago. PayPal opera bajo su propia política de privacidad.
+    - **Instituciones bancarias:** para la recepción de pagos vía SPEI.
+    - **Google LLC:** a través de Google Meet (para la impartición de sesiones), Google Drive (para el almacenamiento de materiales del Titular) y, en su caso, herramientas de analítica web (véase Sección 8).
+    - **Autoridades competentes:** cuando exista requerimiento fundado y motivado conforme a la normativa aplicable.
+
+    Conforme al artículo 37 de la LFPDPPP, estas transferencias no requieren el consentimiento del Titular por ser necesarias para el mantenimiento o cumplimiento de la relación jurídica entre el Responsable y el Titular, o para el cumplimiento de obligaciones legales.
+
+    ## 6. Ejercicio de derechos ARCO
+
+    El Titular tiene derecho a Acceder, Rectificar, Cancelar u Oponerse al tratamiento de sus datos personales ("derechos ARCO"), así como a revocar el consentimiento otorgado.
+
+    **Medio para ejercer los derechos ARCO:** El Titular deberá enviar una solicitud al correo electrónico **info@axolingua.com** con la siguiente información:
+
+    - Nombre completo del Titular y medio para recibir respuesta.
+    - Documento que acredite su identidad (copia de identificación oficial) o, en su caso, la representación legal.
+    - Descripción clara y precisa de los datos personales sobre los que se busca ejercer el derecho.
+    - Cualquier otro elemento que facilite la localización de los datos.
+
+    El Responsable dará respuesta a la solicitud en un plazo máximo de veinte (20) días hábiles, contados a partir de la fecha en que se reciba la solicitud completa, conforme al artículo 32 de la LFPDPPP. En caso de resultar procedente, el Responsable hará efectiva la determinación dentro de los quince (15) días hábiles siguientes.
+
+    ## 7. Revocación del consentimiento
+
+    El Titular puede revocar en cualquier momento el consentimiento otorgado para el tratamiento de sus datos personales, siempre que dicha revocación no tenga efectos retroactivos ni contravenga disposiciones legales que exijan la conservación de los datos (p. ej. obligaciones fiscales relacionadas con CFDI emitidos).
+
+    La revocación se solicita por el mismo medio previsto para los derechos ARCO: correo electrónico a info@axolingua.com.
+
+    ## 8. Uso de cookies y tecnologías de rastreo
+
+    El sitio web www.axolingua.com utiliza cookies y tecnologías similares para mejorar la experiencia de navegación, recordar preferencias de idioma (español/inglés) y, en su caso, analizar el uso del sitio.
+
+    **Datos recabados mediante estas tecnologías:**
+
+    - Preferencia de idioma seleccionada por el usuario.
+    - Marca de tiempo y duración de la visita.
+    - Páginas visitadas y trayectoria dentro del sitio.
+    - Dirección IP aproximada y tipo de dispositivo/navegador.
+
+    El Titular puede deshabilitar el uso de cookies desde la configuración de su navegador. La desactivación de cookies esenciales puede afectar el funcionamiento del sitio.
+
+    ## 9. Plazo de conservación
+
+    El Responsable conservará los datos personales durante los siguientes plazos:
+
+    - Datos de contacto de prospectos que no contraten servicios: hasta veinticuatro (24) meses posteriores a la última interacción.
+    - Datos de estudiantes activos: durante la vigencia de la relación de servicio y hasta veinticuatro (24) meses posteriores a la última sesión.
+    - Datos fiscales y comprobantes CFDI: durante los plazos que establezca la legislación fiscal aplicable (mínimo cinco años).
+    - Materiales pedagógicos del Titular: hasta doce (12) meses posteriores a la conclusión del servicio, salvo autorización expresa del Titular para su conservación en el vault compartido con fines pedagógicos.
+
+    ## 10. Medidas de seguridad
+
+    El Responsable implementa medidas de seguridad administrativas, técnicas y físicas razonables para proteger los datos personales contra pérdida, uso indebido, acceso no autorizado, alteración o divulgación. Estas medidas incluyen, entre otras:
+
+    - Acceso restringido a los datos únicamente a personal autorizado del Responsable.
+    - Uso de servicios de almacenamiento con cifrado en tránsito y en reposo (Google Workspace).
+    - Autenticación mediante contraseñas robustas y verificación en dos pasos en cuentas operativas.
+    - Respaldos periódicos y protocolos de recuperación.
+
+    ## 11. Limitación del uso y divulgación
+
+    El Titular puede limitar el uso y divulgación de sus datos personales mediante:
+
+    - Solicitud escrita al correo info@axolingua.com.
+    - Inscripción en el Registro Público para Evitar Publicidad (REPEP) de la PROFECO, cuando aplique.
+    - Configuración de su navegador para bloquear cookies no esenciales.
+
+    ## 12. Modificaciones al Aviso de Privacidad
+
+    El presente Aviso de Privacidad puede sufrir modificaciones derivadas de cambios en la normativa aplicable, en el modelo de negocio del Responsable o en las prácticas de tratamiento de datos. Cualquier modificación será notificada mediante:
+
+    - Publicación de la versión actualizada en www.axolingua.com/aviso-de-privacidad, indicando la fecha de última actualización.
+    - En su caso, aviso directo por correo electrónico cuando el cambio afecte sustancialmente las finalidades del tratamiento.
+
+    ## 13. Aceptación del Aviso
+
+    Al proporcionar sus datos personales a través del formulario de contacto, correo electrónico u otro medio, el Titular reconoce haber leído y comprendido el presente Aviso de Privacidad, y otorga su consentimiento para el tratamiento de sus datos personales conforme a las finalidades primarias descritas.
+
+    ## 14. Autoridad reguladora
+
+    En caso de que el Titular considere que su derecho a la protección de datos personales ha sido vulnerado, puede acudir ante la **Secretaría Anticorrupción y Buen Gobierno** o la autoridad competente que en su momento asuma las funciones que correspondían al Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI).
+
+en:
+  meta:
+    title: "Privacy Notice — Axolingua"
+    description: "Axolingua's Privacy Notice under Mexico's LFPDPPP: what data we collect, how we use it, and how to exercise your ARCO rights."
+  header:
+    label: "Legal"
+    heading: "Comprehensive Privacy Notice"
+    subheading: "How we handle your personal data at Axolingua, under Mexico's Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP). The Spanish version is the legally authoritative text; this English version is provided as a courtesy translation."
+    updated_label: "Last updated"
+    updated: "July 8, 2026"
+  content: |
+    ## 1. Identity and address of the data controller
+
+    In compliance with articles 15 and 16 of Mexico's *Federal Law on the Protection of Personal Data Held by Private Parties* ("LFPDPPP"), **Axolingua** (hereinafter, "the Controller"), with address in Mexico City, Mexico, and contact email **info@axolingua.com**, is responsible for the processing and protection of your personal data.
+
+    ## 2. Scope of this Notice
+
+    This Privacy Notice applies to personal data collected through:
+
+    - The website www.axolingua.com, its subdomains, and its contact forms.
+    - Direct communications by email, phone, or messaging with the Controller.
+    - The provision of language tutoring services contracted by the Data Subject.
+
+    ## 3. Personal data collected
+
+    For the purposes described in this Notice, the Controller collects the following personal data:
+
+    ### 3.1 Identification and contact data
+
+    - Full name.
+    - Email address.
+    - Phone number (optional).
+    - Country and city of residence (to schedule sessions across time zones).
+
+    ### 3.2 Tax data (only if the Data Subject requests a CFDI invoice)
+
+    - Name or business name as per proof of tax status.
+    - Federal Taxpayer Registry (RFC).
+    - Tax address.
+    - Tax regime and CFDI use.
+    - Email address for delivery of tax receipts.
+
+    ### 3.3 Pedagogical data arising from service delivery
+
+    - Level of proficiency in the target language and initial diagnostic assessment.
+    - Learning objectives, profession, interests, and context declared by the Data Subject.
+    - Session records (dates, duration, topics, assigned homework, and instructor observations).
+    - Materials produced by the Data Subject during sessions (exercises, texts, recordings when expressly authorized by the Data Subject).
+
+    ### 3.4 Browsing data (see Section 8)
+
+    - IP address, browser and device type, pages visited, and browsing time.
+
+    ## 4. Purposes of processing
+
+    ### 4.1 Primary purposes (necessary for the legal relationship)
+
+    - Handle information requests and initial inquiries submitted through the contact form.
+    - Schedule and deliver the free 45-minute consultation and sample class.
+    - Design a personalized study plan based on the Data Subject's level, objectives, and context.
+    - Deliver contracted tutoring sessions, monitor progress, and adapt the syllabus.
+    - Send operational communications related to the service (scheduling, reminders, session changes, supporting materials).
+    - Process payments via SPEI or PayPal and, where applicable, issue CFDI invoices in accordance with applicable tax regulations.
+    - Comply with the Controller's legal, tax, and contractual obligations.
+
+    ### 4.2 Secondary purposes (not necessary for the service)
+
+    Additionally, the Controller may use your data for the following purposes:
+
+    - Request feedback on service quality.
+    - Send information about new programs, workshops, conversation groups, or other Axolingua services.
+    - Send educational content, free resources, or newsletters.
+
+    **Consent for secondary purposes:** If the Data Subject does not wish their data to be processed for secondary purposes, they may indicate so by:
+
+    - Checking the corresponding box on the contact form at the time of collection; or
+    - Sending an email to info@axolingua.com requesting exclusion.
+
+    Refusing consent for secondary purposes will not be grounds to deny the contracted services.
+
+    ## 5. Transfers of personal data
+
+    The Controller does not sell, rent, or commercialize the Data Subject's personal data. However, in order to provide services and comply with legal obligations, the Controller transfers certain data to the following third parties:
+
+    - **Tax Administration Service (SAT):** for compliance with tax obligations, when the Data Subject requests a CFDI invoice.
+    - **PayPal (PayPal Holdings, Inc.):** when the Data Subject chooses this payment method. PayPal operates under its own privacy policy.
+    - **Banking institutions:** for receipt of SPEI payments.
+    - **Google LLC:** through Google Meet (for delivering sessions), Google Drive (for storing the Data Subject's materials), and, where applicable, web analytics tools (see Section 8).
+    - **Competent authorities:** where there is a duly grounded and motivated request under applicable regulations.
+
+    Pursuant to article 37 of the LFPDPPP, these transfers do not require the Data Subject's consent as they are necessary for maintaining or fulfilling the legal relationship between the Controller and the Data Subject, or for complying with legal obligations.
+
+    ## 6. Exercise of ARCO rights
+
+    The Data Subject has the right to Access, Rectify, Cancel, or Oppose the processing of their personal data ("ARCO rights"), as well as to revoke the consent granted.
+
+    **Means to exercise ARCO rights:** The Data Subject must send a request to the email address **info@axolingua.com** including the following information:
+
+    - Full name of the Data Subject and means to receive a response.
+    - Document proving their identity (copy of official ID) or, where applicable, legal representation.
+    - Clear and precise description of the personal data on which the right is to be exercised.
+    - Any other element that facilitates the location of the data.
+
+    The Controller will respond to the request within a maximum of twenty (20) business days from the date the complete request is received, in accordance with article 32 of the LFPDPPP. If deemed applicable, the Controller will act on the determination within the following fifteen (15) business days.
+
+    ## 7. Revocation of consent
+
+    The Data Subject may revoke, at any time, the consent granted for the processing of their personal data, provided that such revocation does not have retroactive effects nor contravene legal provisions requiring the retention of data (e.g. tax obligations related to issued CFDI invoices).
+
+    Revocation is requested via the same channel as ARCO rights: email to info@axolingua.com.
+
+    ## 8. Use of cookies and tracking technologies
+
+    The website www.axolingua.com uses cookies and similar technologies to improve browsing experience, remember language preferences (Spanish/English) and, where applicable, analyze site usage.
+
+    **Data collected through these technologies:**
+
+    - Language preference selected by the user.
+    - Timestamp and duration of the visit.
+    - Pages visited and path within the site.
+    - Approximate IP address and device/browser type.
+
+    The Data Subject may disable cookies through their browser settings. Disabling essential cookies may affect site functionality.
+
+    ## 9. Retention period
+
+    The Controller will retain personal data for the following periods:
+
+    - Contact data of prospects who do not contract services: up to twenty-four (24) months following the last interaction.
+    - Data of active students: for the duration of the service relationship and up to twenty-four (24) months following the last session.
+    - Tax data and CFDI receipts: for the periods established by applicable tax legislation (minimum five years).
+    - Pedagogical materials of the Data Subject: up to twelve (12) months following the conclusion of the service, unless the Data Subject expressly authorizes their retention in the shared vault for pedagogical purposes.
+
+    ## 10. Security measures
+
+    The Controller implements reasonable administrative, technical, and physical security measures to protect personal data against loss, misuse, unauthorized access, alteration, or disclosure. These measures include, among others:
+
+    - Access to data restricted to authorized personnel of the Controller only.
+    - Use of storage services with encryption in transit and at rest (Google Workspace).
+    - Authentication through strong passwords and two-step verification on operational accounts.
+    - Periodic backups and recovery protocols.
+
+    ## 11. Limitation of use and disclosure
+
+    The Data Subject may limit the use and disclosure of their personal data by:
+
+    - Written request to info@axolingua.com.
+    - Registration in the Public Registry to Avoid Advertising (REPEP) of PROFECO, where applicable.
+    - Configuring their browser to block non-essential cookies.
+
+    ## 12. Modifications to the Privacy Notice
+
+    This Privacy Notice may be modified due to changes in applicable regulations, the Controller's business model, or data processing practices. Any modification will be notified through:
+
+    - Publication of the updated version at www.axolingua.com/aviso-de-privacidad, indicating the date of last update.
+    - Where applicable, direct notice by email when the change substantially affects the purposes of processing.
+
+    ## 13. Acceptance of the Notice
+
+    By providing your personal data through the contact form, email, or any other means, the Data Subject acknowledges having read and understood this Privacy Notice, and grants consent for the processing of their personal data in accordance with the primary purposes described.
+
+    ## 14. Regulatory authority
+
+    If the Data Subject considers that their right to personal data protection has been violated, they may turn to the **Secretaría Anticorrupción y Buen Gobierno** or the authority that at any given time assumes the functions previously held by the National Institute of Transparency, Access to Information and Protection of Personal Data (INAI).

@@ -29,7 +29,7 @@
 
     <div class="form-group">
       <label class="form-label" for="ff-whatsapp">{{ t.form.whatsapp }}</label>
-      <input class="form-input" type="tel" id="ff-whatsapp" name="whatsapp" required
+      <input class="form-input" type="tel" id="ff-whatsapp" name="whatsapp"
              autocomplete="tel" placeholder="{{ t.form.whatsapp_placeholder }}">
     </div>
 
@@ -60,7 +60,35 @@
                 placeholder="{{ t.form.message_placeholder }}"></textarea>
     </div>
 
+    <div class="form-group form-consent">
+      <label class="form-consent__label" for="ff-consent">
+        <input class="form-consent__input" type="checkbox" id="ff-consent" name="consentimiento" value="si" required
+               data-required-msg="{{ t.form.consent_required_msg }}">
+        <span class="form-consent__text">{{ t.form.consent_before }}<a href="{{ lang_prefix }}/aviso-de-privacidad/" target="_blank" rel="noopener">{{ t.form.consent_link }}</a>{{ t.form.consent_after }}</span>
+      </label>
+    </div>
+
     <button class="btn btn-pink btn-lg" type="submit" style="width:100%;justify-content:center;">{{ t.form.submit }}</button>
     <p class="form-note">{{ t.form.note }}</p>
   </form>
 </div>
+
+<script>
+  (function () {
+    var form = document.querySelector('form[name="free-class"]');
+    if (!form) return;
+    var consent = form.querySelector('#ff-consent');
+    if (!consent) return;
+    // Custom validation message (HTML5 setCustomValidity)
+    var msg = consent.getAttribute('data-required-msg') || '';
+    consent.addEventListener('invalid', function () { consent.setCustomValidity(msg); });
+    consent.addEventListener('change', function () { consent.setCustomValidity(''); });
+    form.addEventListener('submit', function (e) {
+      if (!consent.checked) {
+        e.preventDefault();
+        consent.setCustomValidity(msg);
+        consent.reportValidity();
+      }
+    });
+  })();
+</script>

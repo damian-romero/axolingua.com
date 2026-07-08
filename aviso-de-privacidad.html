@@ -1,0 +1,31 @@
+---
+layout: default
+page_id: privacy
+permalink: /aviso-de-privacidad/
+hide_banner: true
+---
+{% comment %}
+  AVISO DE PRIVACIDAD (LFPDPPP).
+  Content lives in _data/pages/privacy.yml — never edit the copy here.
+  Same slug both languages (polyglot renders the English version at /en/aviso-de-privacidad/).
+{% endcomment %}
+{% assign t = site.data.strings[site.active_lang] %}
+{% if site.active_lang == site.default_lang %}{% assign lang_prefix = '' %}{% else %}{% assign lang_prefix = '/' | append: site.active_lang %}{% endif %}
+{% assign pg = site.data.pages.privacy[site.active_lang] %}
+
+<section class="page-header">
+  <div class="wrap">
+    <p class="section-label">{{ pg.header.label }}</p>
+    <h1 class="section-title">{{ pg.header.heading }}</h1>
+    <p class="lead">{{ pg.header.subheading }}</p>
+    <p class="legal-updated">{{ pg.header.updated_label }}: {{ pg.header.updated }}</p>
+  </div>
+</section>
+
+<section class="section--tight" style="padding-top: 0;">
+  <div class="wrap">
+    <article class="legal-doc">
+      {{ pg.content | markdownify }}
+    </article>
+  </div>
+</section>

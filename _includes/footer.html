@@ -19,6 +19,11 @@
         <a href="https://wa.me/{{ site.whatsapp_number }}?text={{ t.whatsapp.prefill | url_encode }}" rel="noopener">{{ t.footer.whatsapp_label }}</a>
         <a href="mailto:{{ site.contact_email }}">{{ t.footer.email_label }}</a>
       </div>
+
+      <div class="footer__col">
+        <h4>{{ t.footer.legal_label }}</h4>
+        <a href="{{ lang_prefix }}/aviso-de-privacidad/">{{ t.footer.privacy_link }}</a>
+      </div>
     </div>
 
     <div class="footer__meta">{{ t.footer.location }}</div>
