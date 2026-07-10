@@ -19,6 +19,8 @@
     languages:
       - label: "Español nativo"
         color: pink
+      - label: "Inglés C2"
+        color: jade
       - label: "Italiano C1"
         color: neutral
       - label: "Francés básico"
@@ -32,6 +34,8 @@
     languages:
       - label: "Spanish native"
         color: pink
+      - label: "English C2"
+        color: jade
       - label: "Italian C1"
         color: neutral
       - label: "French basic"
