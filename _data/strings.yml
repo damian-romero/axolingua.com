@@ -10,6 +10,9 @@ es:
     about: "Nosotros"
     contact: "Contacto"
     cta: "Clase gratis"
+    # Free exercise library (exercises.axolingua.com) — separate app, linked
+    # via site.exercises_url. See _includes/nav.html.
+    exercises: "Ejercicios gratis"
     # Reserved for the future student portal link (chat.axolingua.com).
     # Rendered only when site config enables it — see _includes/nav.html.
     portal: "Portal"
@@ -57,6 +60,7 @@ es:
     whatsapp_label: "WhatsApp"
     legal_label: "Legal"
     privacy_link: "Aviso de Privacidad"
+    exercises_link: "Ejercicios gratis →"
   lang_toggle:
     es: "ES"
     en: "EN"
@@ -70,6 +74,7 @@ en:
     about: "About"
     contact: "Contact"
     cta: "Free class"
+    exercises: "Free exercises"
     portal: "Portal"
     menu_label: "Menu"
   cta:
@@ -115,6 +120,7 @@ en:
     whatsapp_label: "WhatsApp"
     legal_label: "Legal"
     privacy_link: "Privacy Notice"
+    exercises_link: "Free exercises →"
   lang_toggle:
     es: "ES"
     en: "EN"

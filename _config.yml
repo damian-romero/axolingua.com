@@ -25,6 +25,11 @@ plugins:
 whatsapp_number: "5215574792013" # international format, no "+" (wa.me)
 contact_email: "info@axolingua.com"
 
+# Sibling property: free exercise library, shares brand infra, separate app.
+# Never build /ejercicios locally (see CLAUDE.md URL discipline) — only
+# link out. Language-aware link built in nav.html / footer.html.
+exercises_url: "https://exercises.axolingua.com"
+
 # Analytics: single lightweight slot. Set to your domain to enable
 # Plausible (e.g. "axolingua.com"); leave empty to disable entirely.
 plausible_domain: ""

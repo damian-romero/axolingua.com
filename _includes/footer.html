@@ -12,6 +12,9 @@
         <a href="{{ lang_prefix }}/programas/">{{ t.nav.programs }}</a>
         <a href="{{ lang_prefix }}/nosotros/">{{ t.nav.about }}</a>
         <a href="{{ lang_prefix }}/contacto/">{{ t.nav.contact }}</a>
+        {% if site.exercises_url %}
+        <a href="{{ site.exercises_url }}{% if site.active_lang == 'en' %}/en{% endif %}/ejercicios/" target="_blank" rel="noopener">{{ t.footer.exercises_link }}</a>
+        {% endif %}
       </div>
 
       <div class="footer__col">

@@ -8,6 +8,8 @@
   EXPANDABILITY: a future "Portal" link (chat.axolingua.com) renders
   automatically when `portal_url` is set in _config.yml — the label
   already exists in _data/strings.yml (nav.portal).
+  The free exercise library (exercises.axolingua.com) is linked the same
+  way via `exercises_url` — see _config.yml.
 {% endcomment %}
 <header class="nav">
   <div class="wrap nav__inner">
@@ -22,6 +24,9 @@
       <a class="nav__link {% if page.url == '/programas/' %}is-active{% endif %}" href="{{ lang_prefix }}/programas/">{{ t.nav.programs }}</a>
       <a class="nav__link {% if page.url == '/nosotros/' %}is-active{% endif %}" href="{{ lang_prefix }}/nosotros/">{{ t.nav.about }}</a>
       <a class="nav__link {% if page.url == '/contacto/' %}is-active{% endif %}" href="{{ lang_prefix }}/contacto/">{{ t.nav.contact }}</a>
+      {% if site.exercises_url %}
+      <a class="nav__link" href="{{ site.exercises_url }}{% if site.active_lang == 'en' %}/en{% endif %}/ejercicios/" target="_blank" rel="noopener">{{ t.nav.exercises }} ↗</a>
+      {% endif %}
       {% if site.portal_url %}
       <a class="nav__link" href="{{ site.portal_url }}">{{ t.nav.portal }}</a>
       {% endif %}

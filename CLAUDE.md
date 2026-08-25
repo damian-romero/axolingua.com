@@ -15,7 +15,7 @@ The public marketing site for Axolingua (axolingua.com), a boutique bilingual tu
 3. **No Odoo, no CRM, no third-party form services.** Netlify Forms only.
 4. **Spanish is Mexican Spanish, tú register.** Draft Spanish first, then English. Never split a heading between languages; never switch languages mid-CTA.
 5. **Brand:** tokens live only in `_sass/_tokens.scss` (extractable — the portal and reference site reuse it). Ivory backgrounds, never pure white/grey/black. Wordmark = italic pink "axo" + regular "lingua" (Fraunces light). Program colors are fixed: Expats=pink, English=jade, SSP=ochre, Groups=neutral.
-6. **URL discipline:** never create `/portal`, `/chat`, or `/docs` paths. chat.axolingua.com and reference.axolingua.com are separate apps — this site only ever links to them (`portal_url` in `_config.yml`).
+6. **URL discipline:** never create `/portal`, `/chat`, `/docs`, or `/ejercicios` paths. chat.axolingua.com, reference.axolingua.com, and exercises.axolingua.com are separate apps — this site only ever links to them (`portal_url`, `exercises_url` in `_config.yml`).
 7. **Out of scope for MVP:** blog, testimonials, pricing page, per-program pages, group schedules, student/teacher features, heavy animation.
 
 ## Architecture notes
